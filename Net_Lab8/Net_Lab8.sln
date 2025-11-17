@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Net_Lab8", "Net_Lab8.csproj", "{AD6BB1C7-3467-4689-B210-83CB103366D2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "laba8_test", "..\laba8_test\laba8_test.csproj", "{4DED32BB-33C7-4AA1-A732-D02FB19A10C6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WpfApp1", "..\WpfApp1\WpfApp1.csproj", "{3052484F-984D-4AF2-9797-2815B54A102F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AD6BB1C7-3467-4689-B210-83CB103366D2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AD6BB1C7-3467-4689-B210-83CB103366D2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AD6BB1C7-3467-4689-B210-83CB103366D2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AD6BB1C7-3467-4689-B210-83CB103366D2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4DED32BB-33C7-4AA1-A732-D02FB19A10C6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4DED32BB-33C7-4AA1-A732-D02FB19A10C6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4DED32BB-33C7-4AA1-A732-D02FB19A10C6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4DED32BB-33C7-4AA1-A732-D02FB19A10C6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3052484F-984D-4AF2-9797-2815B54A102F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3052484F-984D-4AF2-9797-2815B54A102F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3052484F-984D-4AF2-9797-2815B54A102F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3052484F-984D-4AF2-9797-2815B54A102F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {89334E9B-6636-4D53-9FBA-8D6DEABD62E6}
+	EndGlobalSection
+EndGlobal
